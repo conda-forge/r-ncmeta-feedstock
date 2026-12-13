@@ -3,7 +3,7 @@
 
 package:
   name: r-ncmeta
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6d02d583447715c527444608746124dcd81e4fd4c44578898f59172cab5cfd48
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
